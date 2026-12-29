@@ -703,8 +703,78 @@ seo:
       to: /blog/tag/kubernetes/
     # 大小写敏感的老 slug（Hexo 时代大写，现在小写）
     - from: /blog/flutter手机ai-agent
-      to: /blog/Flutter手机AI-Agent/
+      to: /blog/flutter-phone-ai-agent/
 
+    # === 2026-12-29 中文 slug → 英文 slug 全量迁移（34 条）===
+    # 老中文 URL 已被 Google 收录，meta-refresh+canonical 保留权重；上线后几周自动迁移索引
+    - from: /blog/我做了一年副业-一分钱没赚到
+      to: /blog/one-year-side-hustle-zero-revenue/
+    - from: /blog/llama-3-70b-训练实操-几张卡-几天-几美元
+      to: /blog/llama-3-70b-training-in-practice/
+    - from: /blog/tpu-vs-gpu-硬件-roofline-的三条分水岭
+      to: /blog/tpu-vs-gpu-roofline-divides/
+    - from: /blog/transformer-math-flops-参数-显存-kv-cache-精确算
+      to: /blog/transformer-math-flops-memory-kv-cache/
+    - from: /blog/sharded-matmul-分片矩阵乘的通用记号
+      to: /blog/sharded-matmul-unified-notation/
+    - from: /blog/roofline-分析-算清楚一个-kernel-到底该多快
+      to: /blog/roofline-analysis-kernel-speed/
+    - from: /blog/分布式-transformer-深度解析-从张量形状到通信拓扑
+      to: /blog/distributed-transformer-deep-dive/
+    - from: /blog/llm-评估-为什么-benchmark-都不太靠谱
+      to: /blog/llm-eval-why-benchmarks-mislead/
+    - from: /blog/long-context-三条路-rope-yarn-ring-attention
+      to: /blog/long-context-rope-yarn-ring-attention/
+    - from: /blog/transformer-从零推导-注意力到底在算什么
+      to: /blog/transformer-attention-from-scratch/
+    - from: /blog/从-gpt1-到-gpt5-架构演进与-scaling-law
+      to: /blog/gpt1-to-gpt5-architecture-scaling/
+    - from: /blog/对齐三部曲-sft-rlhf-dpo
+      to: /blog/alignment-trilogy-sft-rlhf-dpo/
+    - from: /blog/agentic-cpu-完全体
+      to: /blog/agentic-cpu-full-picture/
+    - from: /blog/continuous-batching-深入实现
+      to: /blog/continuous-batching-deep-implementation/
+    - from: /blog/cuda-graph-llm-推理实战
+      to: /blog/cuda-graph-llm-inference-in-practice/
+    - from: /blog/deepseek-v4-稀疏注意力完全解剖
+      to: /blog/deepseek-v4-sparse-attention-anatomy/
+    - from: /blog/flashattention-三代演进
+      to: /blog/flashattention-three-generations/
+    - from: /blog/moe-推理完整机制
+      to: /blog/moe-inference-mechanics/
+    - from: /blog/radixattention-深潜
+      to: /blog/radixattention-deep-dive/
+    - from: /blog/speculative-decoding-全家桶
+      to: /blog/speculative-decoding-all-variants/
+    - from: /blog/vllm-vs-sglang-架构哲学
+      to: /blog/vllm-vs-sglang-architecture-philosophy/
+    - from: /blog/vllm-三年演进史
+      to: /blog/vllm-three-year-evolution/
+    - from: /blog/推理引擎-2026-六大主线
+      to: /blog/inference-engines-2026-six-themes/
+    - from: /blog/现代-llm-推理引擎剖析
+      to: /blog/modern-llm-inference-engine-anatomy/
+    - from: /blog/训练时代的黄昏
+      to: /blog/twilight-of-the-training-era/
+    - from: /blog/大模型硬件架构终局推演
+      to: /blog/llm-hardware-endgame/
+    - from: /blog/我的博客起源
+      to: /blog/origin-of-my-blog/
+    - from: /blog/把人生托管到-github
+      to: /blog/host-your-life-on-github/
+    - from: /blog/spore群智agent
+      to: /blog/spore-swarm-agents/
+    - from: /blog/Flutter手机AI-Agent
+      to: /blog/flutter-phone-ai-agent/
+    - from: /blog/内容自动分发方案
+      to: /blog/write-once-post-everywhere/
+    - from: /blog/多Agent系统架构
+      to: /blog/multi-agent-system-architecture/
+    - from: /blog/开发工作流7件自动化
+      to: /blog/7-dev-workflow-automations/
+    - from: /blog/被动收入第0个月
+      to: /blog/passive-income-month-0/
   gone:
     # 老 Hexo 时代的孤立英文文章（8 条中的几个代表）
     - /blog/harry-potter-and-the-half-blood-prince
